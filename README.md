@@ -1,1 +1,3 @@
-# study-lean
+# Lean練習用
+
+『ゼロから始めるLean言語入門』参照
